@@ -1,0 +1,12 @@
+ Регистрация для наших данных
+ git config --global user.name ""
+ git config --global user.email ""
+
+ Команда только для одного проекта
+ git init
+ git remote add origin https://github.com/ErlanDZ/PythonProject2.git
+
+ Основные команды для работв с GIT
+ git status   состояние проекта
+ git add .    скопировать в буфер обмена
+ git commit -m "lesson"  сохраняем
